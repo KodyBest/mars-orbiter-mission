@@ -22,9 +22,14 @@ An independent spacecraft systems engineering project focused on the conceptual 
 - Mission lifetime: Two Earth years to balance scientific return, reliability, and operational costs while covering a full Martian seasonal cycle.
 
 ## Project Status
-Phase 1: Mission definition and preliminary requirements.
 
-All requirements are preliminary and subject to feasibility analysis.
+- Phase 1: Mission Definition and Preliminary Requirements — Complete
+- Phase 2: Orbital Mechanics and Analysis — In Progress
+
+Preliminary circular orbit calculations and MATLAB altitude analysis have been completed. Orbital inclination and surface coverage analysis are next.
+
+All requirements and design decisions remain preliminary and subject to feasibility analysis.
+
 
 ## Preliminary Orbital Analysis
 
