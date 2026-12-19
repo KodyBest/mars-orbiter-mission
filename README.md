@@ -26,3 +26,47 @@ An independent spacecraft systems engineering project focused on the conceptual 
 Phase 1: Mission definition and preliminary requirements.
 
 All requirements are preliminary and subject to feasibility analysis.
+
+## Preliminary Orbital Analysis
+
+A MATLAB simulation was developed to analyze circular Mars
+orbits at altitudes ranging from 150 km to 1,500 km.
+
+### Selected Orbital Parameters
+
+| Parameter | Value |
+|---|---:|
+| Orbital altitude | 300 km |
+| Orbital radius | 3,689.5 km |
+| Orbital velocity | 3.407 km/s |
+| Orbital period | 113.40 minutes |
+| Orbits per Martian day | 13.04 |
+
+### Orbital Velocity vs. Altitude
+
+![Orbital Velocity](orbital_velocity.png)
+
+As orbital altitude increases, orbital velocity decreases.
+
+### Orbital Period vs. Altitude
+
+![Orbital Period](orbital_period.png)
+
+As orbital altitude increases, orbital period increases
+because the spacecraft travels a greater distance at
+a lower orbital velocity.
+
+### Model Assumptions and Limitations
+
+- Circular orbit
+- Two-body gravitational model
+- Atmospheric drag neglected
+- Orbital perturbations neglected
+
+The selected altitude of 300 km is preliminary and
+requires further imaging and orbital feasibility analysis.
+
+### MATLAB Source Code
+
+[View MATLAB Orbital Analysis](Mars_project.m)
+
