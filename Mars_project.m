@@ -71,3 +71,62 @@ exportgraphics(figure(1), ...
 
 exportgraphics(figure(2), ...
     'orbital_period.png', 'Resolution', 300);
+%% Orbital Inclination and Ground Track Analysis
+
+i = 90;                 % Orbital inclination (degrees)
+mission_days = 730;      % Mission duration (Earth days)
+
+delta_lon = (T_min/sol)*360;
+ground_distance = R*deg2rad(delta_lon);
+total_orbits = (mission_days*24*60)/T_min;
+
+fprintf('\nOrbital Inclination and Ground Track Analysis\n');
+fprintf('Orbital inclination: %.1f degrees\n', i);
+fprintf('Ground track displacement: %.2f degrees\n', delta_lon);
+fprintf('Equatorial ground track distance: %.2f km\n', ground_distance);
+fprintf('Total mission orbits: %.0f\n', total_orbits);
+
+%% 3D Mars Orbital Model
+
+theta = linspace(0, 2*pi, 1000);
+
+% Spacecraft orbital coordinates
+x = r*cos(theta);
+y = r*sin(theta)*cosd(i);
+z = r*sin(theta)*sind(i);
+
+% Create Mars sphere
+[X,Y,Z] = sphere(100);
+
+figure;
+
+surf(R*X, R*Y, R*Z, ...
+    'FaceColor', [0.75 0.35 0.20], ...
+    'EdgeColor', 'none');
+
+hold on;
+
+% Plot spacecraft orbit
+plot3(x,y,z,'b','LineWidth',2);
+
+% Plot Mars equator
+plot3(R*cos(theta), R*sin(theta), ...
+    zeros(size(theta)), 'k--', ...
+    'LineWidth',1.5);
+
+axis equal;
+grid on;
+view(35,25);
+
+xlabel('X (km)');
+ylabel('Y (km)');
+zlabel('Z (km)');
+
+title('MSRO - 300 km Polar Orbit');
+legend('Mars','Spacecraft Orbit','Equator');
+
+camlight headlight;
+lighting gouraud;
+
+exportgraphics(gcf,'mars_3d_orbit.png', ...
+    'Resolution',300);
