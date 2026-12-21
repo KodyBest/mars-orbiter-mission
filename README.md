@@ -74,3 +74,29 @@ requires further imaging and orbital feasibility analysis.
 
 [View MATLAB Orbital Analysis](Mars_project.m)
 
+## Orbital Inclination and Ground Track Analysis
+
+A preliminary orbital inclination of 90 degrees was selected to provide access to all Martian latitude bands. As Mars rotates beneath the spacecraft, successive orbital passes cross different longitudes.
+
+| Parameter | Value |
+|---|---:|
+| Orbital inclination | 90 degrees |
+| Ground track displacement per orbit | 27.60 degrees |
+| Equatorial ground track displacement | 1,632.91 km |
+| Mission duration | 730 Earth days |
+| Approximate mission orbits | 9,270 |
+
+### 3D Orbital Model
+
+![Mars Polar Orbit](mars_3d_orbit.png)
+
+### Engineering Findings
+
+- A polar orbit provides access to all latitude bands.
+- Successive ground tracks shift westward due to planetary rotation.
+- Camera imaging width must be evaluated against mission duration, resolution requirements, and data generation.
+- A wider imaging swath may not be necessary if a narrower camera satisfies mission objectives.
+
+### Model Limitations
+
+The current model assumes a spherical Mars and a constant circular orbit. The solar day approximates the planetary rotation period. Actual imaging coverage, lighting conditions, atmospheric drag, and orbital perturbations have not yet been evaluated.
